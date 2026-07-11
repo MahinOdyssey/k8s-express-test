@@ -35,7 +35,7 @@ export const createJob = async (req: Request, res: Response) => {
             restartPolicy: "Never",
           },
         },
-        backoffLimit: 3,
+        backoffLimit: 4,
       },
     };
 
